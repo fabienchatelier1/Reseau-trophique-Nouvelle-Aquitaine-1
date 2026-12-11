@@ -1,0 +1,53 @@
+{
+  "type": "network",
+  "version": "1.0",
+  "data": "data.json",
+  "logo": {
+    "file": "",
+    "link": "",
+    "text": "Fabien Chatelier - ARB NA"
+  },
+  "text": {
+    "more": "Ce graphe représente l\u0027inventaire en chaîne de valeur de produits alimentaires vendues en France. Les données proviennent de la base de données Agribalyse. Le traitement des données à été effectué sur RSTUDIO. Le réseau a été réalisé sur GEPHI. La spacialisation est ForceAtlas2.",
+    "intro": "Ce graphe représente l\u0027inventaire en chaîne de valeur de produits alimentaires vendues en France",
+    "title": "Inventaire en chaîne de valeur des produits alimentaires vendus en France"
+  },
+  "legend": {
+    "edgeLabel": "Place dans la chaîne de valeur, dépendances et pressions",
+    "colorLabel": "Voir_légende",
+    "nodeLabel": "Activité, dépendances et pressions "
+  },
+  "features": {
+    "search": true,
+    "groupSelectorAttribute": false,
+    "hoverBehavior": "default"
+  },
+  "informationPanel": {
+    "groupByEdgeDirection": true,
+    "imageAttribute": false
+  },
+  "sigma": {
+    "drawingProperties": {
+      "defaultEdgeType": "curve",
+      "defaultHoverLabelBGColor": "#002147",
+      "defaultLabelBGColor": "#ddd",
+      "activeFontStyle": "bold",
+      "defaultLabelColor": "#000",
+      "labelThreshold": 10,
+      "defaultLabelHoverColor": "#fff",
+      "fontStyle": "bold",
+      "hoverFontStyle": "bold",
+      "defaultLabelSize": 14
+    },
+    "graphProperties": {
+      "maxEdgeSize": 0.5,
+      "minEdgeSize": 0.2,
+      "minNodeSize": 1,
+      "maxNodeSize": 7
+    },
+    "mouseProperties": {
+      "maxRatio": 20,
+      "minRatio": 0.75
+    }
+  }
+}
