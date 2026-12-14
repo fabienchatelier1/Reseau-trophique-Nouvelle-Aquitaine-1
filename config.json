@@ -40,8 +40,8 @@
       "defaultLabelSize": 14
     },
     "graphProperties": {
-      "maxEdgeSize": 10.0,
-      "minEdgeSize": 10.0,
+      "maxEdgeSize": 5.0,
+      "minEdgeSize": 5.0,
       "minNodeSize": 1,
       "maxNodeSize": 7
     },
