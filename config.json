@@ -8,18 +8,18 @@
     "text": "Fabien Chatelier - ARB NA"
   },
   "text": {
-    "more": "Ce graphe représente le réseau trophique des espèces faune et flore de Nouvelle-Aquitaine. Les noeuds representent les espèces de Nouvelle-Aquitaine. Les liens représentent les relations reliant les espèces entre elles. La couleur des noeuds représente le groupe taxonomique de l\u0027espèce. La taille des noeuds représente la mesure \"betweeness centrality\". La couleur des liens représentent le type de relations. La légende et la méthodologie est disponible ici : \"\"",
+    "more": "Ce graphe représente le réseau trophique des espèces faune et flore de Nouvelle-Aquitaine. Les noeuds representent les espèces de Nouvelle-Aquitaine. Les liens représentent les relations reliant les espèces entre elles. La couleur des noeuds représente le groupe taxonomique de l\u0027espèce. La taille des noeuds représente la mesure \"betweenness centrality\". La couleur des liens représentent le type de relations. La légende et la méthodologie est disponible ici : \"\"",
     "intro": "Graphe du réseau trophique des espèces faune et flore de Nouvelle-Aquitaine",
     "title": "Graphe du réseau trophique des espèces faune et flore de Nouvelle-Aquitaine"
   },
   "legend": {
     "edgeLabel": "Relations espèce faune ou flore de Nouvelle-Aquitaine",
-    "colorLabel": "Voir_légende",
+    "colorLabel": "Voir légende",
     "nodeLabel": "Espèce faune ou flore de Nouvelle-Aquitaine"
   },
   "features": {
     "search": true,
-    "groupSelectorAttribute": false,
+    "groupSelectorAttribute": "Betweenness Centrality",
     "hoverBehavior": "default"
   },
   "informationPanel": {
@@ -28,7 +28,7 @@
   },
   "sigma": {
     "drawingProperties": {
-      "defaultEdgeType": "curve",
+      "defaultEdgeType": "straight",
       "defaultHoverLabelBGColor": "#002147",
       "defaultLabelBGColor": "#ddd",
       "activeFontStyle": "bold",
@@ -40,10 +40,10 @@
       "defaultLabelSize": 14
     },
     "graphProperties": {
-      "maxEdgeSize": 5.0,
-      "minEdgeSize": 5.0,
+      "maxEdgeSize": 4.0,
+      "minEdgeSize": 4.0,
       "minNodeSize": 1,
-      "maxNodeSize": 7
+      "maxNodeSize": 4
     },
     "mouseProperties": {
       "maxRatio": 20,
